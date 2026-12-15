@@ -1,0 +1,10 @@
+[project]
+name = "rpclat"
+version = "0.1.0"
+description = "JSON-RPC latency and block freshness probe"
+requires-python = ">=3.10"
+authors = [{ name = "omaramedvedeva" }]
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["rpclat_probe", "rpclat_store", "rpclat_cli"]
